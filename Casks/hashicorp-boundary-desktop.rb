@@ -2,15 +2,12 @@
 # SPDX-License-Identifier: MPL-2.0
 
 cask "hashicorp-boundary-desktop" do
-  version "2.7.0"
+  version "2.7.1"
 
   on_macos do
-    arch arm: "arm64", intel: "amd64"
+    sha256 "7c6128da2dd8512724b64c4bb2b131b788d63a0cef1d20bb08c3d8e1b0ab5c2b"
 
-    sha256 arm:   "4515f57b60a40255d2deb91b03e908c4dd28626c8671b6aeaafc4ff9b295c659",
-           intel: "8e09cfd211e89585eb3c8bc22e4f6deef50bdacda3806150174c9ac35e45f9dc"
-
-    url "https://releases.hashicorp.com/boundary-desktop/#{version}/boundary-desktop_#{version}_darwin_#{arch}.dmg"
+    url "https://releases.hashicorp.com/boundary-desktop/#{version}/boundary-desktop_#{version}_darwin_arm64.dmg"
 
     app "Boundary.app"
   end
