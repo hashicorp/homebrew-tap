@@ -4,31 +4,31 @@
 class BoundaryEnterprise < Formula
   desc "Boundary Enterprise"
   homepage "https://www.boundaryproject.io/"
-  version "1.1.1+ent"
+  version "1.2.0+ent"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://releases.hashicorp.com/boundary/1.1.1+ent/boundary_1.1.1+ent_darwin_amd64.zip"
-    sha256 "af5731e1fd254ffa3bd568fc9b81156acb0d4719b1adcbd6a15bd47c06494364"
+    url "https://releases.hashicorp.com/boundary/1.2.0+ent/boundary_1.2.0+ent_darwin_amd64.zip"
+    sha256 "a6788ef058b03091f9a3c722d7b30bb0588eda531a7346b194423bf70faa9eb7"
   end
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://releases.hashicorp.com/boundary/1.1.1+ent/boundary_1.1.1+ent_darwin_arm64.zip"
-    sha256 "95191534f531623d27e9fce1ef8704abc517ba33018a376aafd85a9002fae85d"
+    url "https://releases.hashicorp.com/boundary/1.2.0+ent/boundary_1.2.0+ent_darwin_arm64.zip"
+    sha256 "eff556523d109779fa459add91fc016a7bccd1e476236282b5b5ffe432a50377"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://releases.hashicorp.com/boundary/1.1.1+ent/boundary_1.1.1+ent_linux_amd64.zip"
-    sha256 "3a4658982e0ca3cdb320c972a1510af16705345e8e0ff3d539e751a080db6916"
+    url "https://releases.hashicorp.com/boundary/1.2.0+ent/boundary_1.2.0+ent_linux_amd64.zip"
+    sha256 "509a27b6d9f711d0690af4507624760b3bcfe23f676466c94d47ee7b4ab9190e"
   end
 
   if OS.linux? && Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-    url "https://releases.hashicorp.com/boundary/1.1.1+ent/boundary_1.1.1+ent_linux_arm.zip"
-    sha256 "59132093c808017356e3a8a9bef2026228d60fb59479b24c3c37dffb2c03dcea"
+    url "https://releases.hashicorp.com/boundary/1.2.0+ent/boundary_1.2.0+ent_linux_arm.zip"
+    sha256 "7a60b9594d690028708dcab1d942a6b3711c1af051ecde6380458be6e0912f85"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://releases.hashicorp.com/boundary/1.1.1+ent/boundary_1.1.1+ent_linux_arm64.zip"
-    sha256 "6ea3b372f1095113c553263236f85230c8eecc827d7426e380f693e150b6fc7b"
+    url "https://releases.hashicorp.com/boundary/1.2.0+ent/boundary_1.2.0+ent_linux_arm64.zip"
+    sha256 "72880c8db10f8052fea516678755d82f71ec6bba4a57dd656ec94497134e117d"
   end
 
   conflicts_with "boundary-enterprise"
